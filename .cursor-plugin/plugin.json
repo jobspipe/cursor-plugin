@@ -1,0 +1,26 @@
+{
+  "name": "jobspipe-jobs-data",
+  "displayName": "JobsPipe",
+  "version": "1.0.0",
+  "description": "Search live job postings from 30+ ATS feeds and job boards, detect company tech stacks, and read hiring signals from Cursor, through the hosted JobsPipe MCP server.",
+  "author": {
+    "name": "JobsPipe",
+    "email": "support@jobspipe.dev"
+  },
+  "homepage": "https://docs.jobspipe.dev/ai-agents/mcp",
+  "repository": "https://github.com/jobspipe/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jobspipe",
+    "jobs",
+    "job-postings",
+    "hiring",
+    "recruiting",
+    "labor-market",
+    "tech-stack",
+    "sales-intelligence",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

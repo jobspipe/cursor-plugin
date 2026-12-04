@@ -1,0 +1,11 @@
+---
+description: How to use the JobsPipe MCP tools for job-posting and hiring-signal questions
+alwaysApply: false
+---
+
+When the user asks about open jobs, hiring activity, salary ranges, or what technologies a company runs:
+
+- Use the `jobspipe` MCP server. Call `search_jobs` for filtered searches and `detect_company_tech_stack` for a domain.
+- Check `get_account_info` before large pulls; searches and stack scans use the user's own JobsPipe credits.
+- Report only postings the API marks as open. Do not present closed or stale postings as current.
+- Never ask the user to paste an API key into chat. The server signs in with OAuth; for scripts, the user can set their own key in their MCP client configuration.
