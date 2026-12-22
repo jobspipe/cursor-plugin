@@ -2,7 +2,7 @@
   "name": "jobspipe-jobs-data",
   "displayName": "JobsPipe",
   "version": "1.0.0",
-  "description": "Search live job postings from 30+ ATS feeds and job boards, detect company tech stacks, and read hiring signals from Cursor, through the hosted JobsPipe MCP server.",
+  "description": "Search live job postings from 60+ ATS feeds and job boards, detect company tech stacks, and read hiring signals from Cursor, through the hosted JobsPipe MCP server.",
   "author": {
     "name": "JobsPipe",
     "email": "support@jobspipe.dev"
