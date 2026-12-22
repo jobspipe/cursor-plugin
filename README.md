@@ -2,9 +2,11 @@
 
 ![JobsPipe](assets/logo.png)
 
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
 Live job postings, company tech stacks and hiring signals inside Cursor. This plugin connects Cursor to the hosted [JobsPipe MCP server](https://docs.jobspipe.dev/ai-agents/mcp) at `https://mcp.jobspipe.dev/mcp` and adds skills, commands and a rule that teach the agent to use it well. It contains no server code and no credentials.
 
-JobsPipe covers about 50M job postings (including history) from 30+ ATS feeds and job boards, normalized to one schema, with closed-job tracking, a REST API and webhooks.
+JobsPipe covers about 50M job postings (including history) from 60+ ATS feeds and job boards, normalized to one schema, with closed-job tracking, a REST API and webhooks.
 
 ## Install
 
